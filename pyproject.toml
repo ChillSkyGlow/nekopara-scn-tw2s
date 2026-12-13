@@ -1,0 +1,12 @@
+[project]
+name = "nekopara-scn-tw2s"
+version = "0.1.0"
+description = "Nekopara 系列 .ks.scn 脚本繁转简批处理工具"
+readme = "README.md"
+authors = [
+    { name = "凛夜穹光", email = "96030193+ChillSkyGlow@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "opencc>=1.4.2",
+]
